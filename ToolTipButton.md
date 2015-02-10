@@ -2,12 +2,40 @@ It is a image button to show a tooltip message.
 
 The message appears with the mouse click or mouse over.
 
-#### Example
+#### Example 1
 
 ![](images/example1.png)
 
 ```
-Icon icon = new ImageIcon(url); 
-String text = "Visit Japura project at http://www.japura.org"; 
-ToolTipButton ttb = new ToolTipButton(icon, text); 
+    Icon icon = new ImageIcon(url);
+    String text = "Visit Japura project at http://www.japura.org";
+    ToolTipButton toolTipButton = new ToolTipButton(icon, text);
+```
+
+#### Example 2
+
+![](images/example2.png)
+
+```
+    Icon icon = new ImageIcon(url);
+    String text = "Visit Japura project at http://www.japura.org";
+
+    JButton button = new JButton("Click me!");
+
+    JPanel panel = new JPanel();
+    panel.setLayout(new FlowLayout(FlowLayout.RIGHT));
+    panel.setOpaque(false);
+    panel.add(new JLabel("my button:"));
+    panel.add(button);
+
+    final ToolTipButton toolTipButton =
+      new ToolTipButton(icon, null, text, panel,
+        ToolTipButton.ToolTipButtonAnchor.SOUTH);
+
+    button.addActionListener(new ActionListener() {
+      @Override
+      public void actionPerformed(ActionEvent e) {
+        toolTipButton.disposeTooltip();
+      }
+    });
 ```
