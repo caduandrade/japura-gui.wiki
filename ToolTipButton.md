@@ -16,7 +16,7 @@ The message appears with the mouse click or mouse over.
 
 ---
 
-##### Example 2
+##### Example 2: extra component
 
 ![](images/example2.png)
 
