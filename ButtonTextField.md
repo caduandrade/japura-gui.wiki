@@ -21,7 +21,25 @@ Accepts:
 ![](images/buttontextfield/example1c.png)
 
 ```java
+    ActionListener actionListener = new ActionListener() {
+      @Override
+      public void actionPerformed(ActionEvent e) {
+        // action
+      }
+    };
 
+    ButtonTextField field = new ButtonTextField(10);
+    field.addButton("Increase", urlSortIncrease, actionListener);
+    field.addButton("Decrease", urlSortDecrease, actionListener);
+    field.setFixedIcon(urlFind);
+
+    field.addButtonTextFieldListener(new ButtonTextFieldListener() {
+      @Override
+      public void buttonChanged(ButtonTextFieldEvent event) {
+        System.out.println(event.getOldButtonName() + " "
+          + event.getNewButtonName());
+      }
+    });
 ```
 
 --
@@ -29,11 +47,23 @@ Accepts:
 ##### Example 2 
 
 ![](images/buttontextfield/example2a.png)
+
 ![](images/buttontextfield/example2b.png)
+
 ![](images/buttontextfield/example2c.png)
 
 ```java
+    ActionListener actionListener = new ActionListener() {
+      @Override
+      public void actionPerformed(ActionEvent e) {
+        // action
+      }
+    };
 
+    ButtonTextField field = new ButtonTextField(10);
+    field.addButton("Increase", urlSortIncrease, actionListener);
+    field.addButton("Decrease", urlSortDecrease, actionListener);
+    field.setSelectedDropDownIconVisible(false);
 ```
 
 --
@@ -43,7 +73,16 @@ Accepts:
 ![](images/buttontextfield/example3.png)
 
 ```java
-    
+    ActionListener actionListener = new ActionListener() {
+      @Override
+      public void actionPerformed(ActionEvent e) {
+        // action
+      }
+    };
+
+    ButtonTextField field = new ButtonTextField(10);
+    field.addButton("Find", urlFind, actionListener);
+    field.setDropDownVisible(false);    
 ```
 
 ##### Example 4: container for another JTextField component
@@ -51,5 +90,15 @@ Accepts:
 ![](images/buttontextfield/example4.png)
 
 ```java
-    
+    ActionListener actionListener = new ActionListener() {
+      @Override
+      public void actionPerformed(ActionEvent e) {
+        // action
+      }
+    };
+
+    JPasswordField pf = new JPasswordField(10);
+    ButtonTextField field = new ButtonTextField(pf);
+    field.addButton("Login", urlKey, actionListener);
+    field.setDropDownVisible(false);    
 ```
