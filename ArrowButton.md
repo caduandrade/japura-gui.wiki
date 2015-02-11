@@ -1,6 +1,6 @@
 Button with a vector arrow shape
 
---
+---
 
 ##### Example 1
 
@@ -21,7 +21,7 @@ Button with a vector arrow shape
     panel.add(new ArrowButton(ArrowButton.LAST));
 ```
 
---
+---
 
 ##### Example 2: choosing the arrow size
 
@@ -36,7 +36,7 @@ Button with a vector arrow shape
     panel.add(new ArrowButton(32));
 ```
 
---
+---
 
 ##### Example 3: adding a listener
 
