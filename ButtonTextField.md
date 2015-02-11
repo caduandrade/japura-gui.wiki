@@ -10,7 +10,7 @@ Accepts:
 
 ![](images/buttontextfield/buttontextfield_2.png)
 
---
+---
 
 ##### Example 1: fixed button icon
 
@@ -42,7 +42,7 @@ Accepts:
     });
 ```
 
---
+---
 
 ##### Example 2 
 
@@ -66,7 +66,7 @@ Accepts:
     field.setSelectedDropDownIconVisible(false);
 ```
 
---
+---
 
 ##### Example 3: single button
 
@@ -84,6 +84,8 @@ Accepts:
     field.addButton("Find", urlFind, actionListener);
     field.setDropDownVisible(false);    
 ```
+
+---
 
 ##### Example 4: container for another JTextField component
 
