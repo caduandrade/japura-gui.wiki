@@ -2,7 +2,7 @@ It is a image button to show a tooltip message.
 
 The message appears with the mouse click or mouse over.
 
----
+--
 
 ##### Example 1
 
@@ -14,7 +14,7 @@ The message appears with the mouse click or mouse over.
     ToolTipButton toolTipButton = new ToolTipButton(icon, text);
 ```
 
----
+--
 
 ##### Example 2: extra component
 
