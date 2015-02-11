@@ -2,11 +2,21 @@ Container with buttons for a JTextField.
 
 ![](images/buttontextfield/buttontextfield_1.png)
 
+Accepts: 
+1. any JTextField component
+2. drop down button area
+3. drop down icon
+4. button icon
+
+![](images/buttontextfield/buttontextfield_2.png)
+
 --
 
-##### Example 1
+##### Example 1: fixed button icon
 
-![](images/arrowbutton/example1.png)
+![](images/buttontextfield/example1a.png)
+![](images/buttontextfield/example1b.png)
+![](images/buttontextfield/example1c.png)
 
 ```java
 
@@ -14,9 +24,11 @@ Container with buttons for a JTextField.
 
 --
 
-##### Example 2: 
+##### Example 2 
 
-![](images/arrowbutton/example2.png)
+![](images/buttontextfield/example2a.png)
+![](images/buttontextfield/example2b.png)
+![](images/buttontextfield/example2c.png)
 
 ```java
 
@@ -24,7 +36,17 @@ Container with buttons for a JTextField.
 
 --
 
-##### Example 3: 
+##### Example 3: single button
+
+![](images/buttontextfield/example3.png)
+
+```java
+    
+```
+
+##### Example 4: container for another JTextField component
+
+![](images/buttontextfield/example4.png)
 
 ```java
     
