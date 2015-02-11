@@ -6,7 +6,7 @@ The message appears with the mouse click or mouse over.
 
 ![](images/example1.png)
 
-```
+```java
     Icon icon = new ImageIcon(url);
     String text = "Visit Japura project at http://www.japura.org";
     ToolTipButton toolTipButton = new ToolTipButton(icon, text);
@@ -16,7 +16,7 @@ The message appears with the mouse click or mouse over.
 
 ![](images/example2.png)
 
-```
+```java
     Icon icon = new ImageIcon(url);
     String text = "Visit Japura project at http://www.japura.org";
 
