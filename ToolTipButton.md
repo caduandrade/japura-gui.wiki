@@ -6,7 +6,7 @@ The message appears with the mouse click or mouse over.
 
 ##### Example 1
 
-![](images/example1.png)
+![](images/tooltipbutton/example1.png)
 
 ```java
     Icon icon = new ImageIcon(url);
@@ -18,7 +18,7 @@ The message appears with the mouse click or mouse over.
 
 ##### Example 2: extra component
 
-![](images/example2.png)
+![](images/tooltipbutton/example2.png)
 
 ```java
     Icon icon = new ImageIcon(url);
