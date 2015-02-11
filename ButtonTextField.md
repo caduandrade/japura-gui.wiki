@@ -15,7 +15,9 @@ Accepts:
 ##### Example 1: fixed button icon
 
 ![](images/buttontextfield/example1a.png)
+
 ![](images/buttontextfield/example1b.png)
+
 ![](images/buttontextfield/example1c.png)
 
 ```java
