@@ -46,39 +46,39 @@ Calendar panel
 ![](images/calendar/example3.png)
 
 ```java
- Calendar calendar = new Calendar(Locale.ENGLISH); 
-  
- GregorianCalendar gc = new GregorianCalendar(); 
- gc.set(GregorianCalendar.YEAR, 2011); 
- gc.set(GregorianCalendar.MONTH, 0); 
- gc.set(GregorianCalendar.DAY_OF_MONTH, 20); 
-  
- PropertiesProvider pp = calendar.getPropertiesProvider(); 
- DefaultPropertiesProvider dpp = (DefaultPropertiesProvider) pp; 
- CalendarProperties cp = dpp.getProperties(); 
- cp.setTopBarBackground(Color.BLACK); 
- cp.setButtonColor(Color.WHITE); 
- cp.setMonthForeground(Color.WHITE); 
- cp.setYearForeground(Color.WHITE); 
-  
- for (DayOfWeek dow : DayOfWeek.values()) { 
-   cp.setDayOfWeekBackground(dow, new Color(70, 70, 70)); 
-& nbsp;} 
- cp.setDayOfWeekForeground(DayOfWeek.SATURDAY, Color.LIGHT_GRAY); 
- cp.setDayOfWeekForeground(DayOfWeek.SUNDAY, Color.LIGHT_GRAY); 
-  
- cp.setTopDayOfWeekSeparatorColor(Color.GRAY); 
- cp.setBottomDayOfWeekSeparatorColor(Color.LIGHT_GRAY); 
-  
- cp.setDayOfMonthBackground(new Color(100, 100, 100)); 
- cp.setDayOfMonthForeground(Color.WHITE); 
- cp.setDayOfNonCurrentMonthBackground(new Color(100, 100, 100)); 
-  
- cp.setSelectedDayOfMonthBackground(Color.LIGHT_GRAY); 
-  
- calendar.update(); 
-  
- calendar.setDate(gc.getTimeInMillis()); 
+    Calendar calendar = new Calendar(Locale.ENGLISH);
+
+    GregorianCalendar gc = new GregorianCalendar();
+    gc.set(GregorianCalendar.YEAR, 2011);
+    gc.set(GregorianCalendar.MONTH, 0);
+    gc.set(GregorianCalendar.DAY_OF_MONTH, 20);
+
+    PropertiesProvider pp = calendar.getPropertiesProvider();
+    DefaultPropertiesProvider dpp = (DefaultPropertiesProvider) pp;
+    CalendarProperties cp = dpp.getProperties();
+    cp.setTopBarBackground(Color.BLACK);
+    cp.setButtonColor(Color.WHITE);
+    cp.setMonthForeground(Color.WHITE);
+    cp.setYearForeground(Color.WHITE);
+
+    for (DayOfWeek dow : DayOfWeek.values()) {
+      cp.setDayOfWeekBackground(dow, new Color(70, 70, 70));
+    }
+    cp.setDayOfWeekForeground(DayOfWeek.SATURDAY, Color.LIGHT_GRAY);
+    cp.setDayOfWeekForeground(DayOfWeek.SUNDAY, Color.LIGHT_GRAY);
+
+    cp.setTopDayOfWeekSeparatorColor(Color.GRAY);
+    cp.setBottomDayOfWeekSeparatorColor(Color.LIGHT_GRAY);
+
+    cp.setDayOfMonthBackground(new Color(100, 100, 100));
+    cp.setDayOfMonthForeground(Color.WHITE);
+    cp.setDayOfNonCurrentMonthBackground(new Color(100, 100, 100));
+
+    cp.setSelectedDayOfMonthBackground(Color.LIGHT_GRAY);
+
+    calendar.update();
+
+    calendar.setDate(gc.getTimeInMillis());
 ```
 
 ---
