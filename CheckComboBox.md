@@ -165,6 +165,10 @@ Example 4: adding listeners
 ![](images/checkcombobox/example6.png)
 
 ```java
+   I18nAdapter.getAdapter().registerHandler(new DefaultGUIHandlerString());
+
+   ...
+
    List<String> countries = Country.getCountries();
  
    CheckComboBox ccb = new CheckComboBox();
@@ -186,6 +190,10 @@ Example 4: adding listeners
 ![](images/checkcombobox/example7.png)
 
 ```java
+   I18nAdapter.getAdapter().registerHandler(new DefaultGUIHandlerString());
+
+   ...
+
    List<String> countries = Country.getCountries();
  
    CheckComboBox ccb = new CheckComboBox();
