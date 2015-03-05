@@ -53,7 +53,7 @@ Uses a specific model to the checked items: ListCheckModel
 ```
 ##### Example 3: defining a popup menu
 
-![](images/checklist/example1.png)
+![](images/checklist/example3.png)
 
 ```java
 	CheckList checkList = new CheckList();
@@ -87,8 +87,6 @@ Uses a specific model to the checked items: ListCheckModel
 ---
 
 ##### Example 4: adding listeners
-
-![](images/checklist/example1.png)
 
 ```java
 	CheckList checkList = new CheckList();
@@ -128,8 +126,6 @@ Uses a specific model to the checked items: ListCheckModel
 ---
 
 ##### Example 5: working with locked and checked items
-
-![](images/checklist/example1.png)
 
 ```java
 	CheckList checkList = new CheckList();
