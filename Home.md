@@ -14,6 +14,7 @@
 * ToolTipButton
  * adding a configurable delay to dispose the hint
  * new constructor to allow to add an extra component in the tooltip
+ * bugfix: images were being rendered as disabled
 
 ##### 10 February 2014 - Japura-GUI 7.0.0 available
 * the project has been migrated from SourceForge
