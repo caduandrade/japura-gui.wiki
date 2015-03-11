@@ -1,6 +1,6 @@
 #### News
 
-##### next version
+##### 11 March 2015 - Japura-GUI 7.0.1 available
 * TitleBar - new methods:
  * public String getTitle()
 * TitlePanel - new methods:
@@ -16,6 +16,6 @@
  * new constructor to allow to add an extra component in the tooltip
  * bugfix: images were being rendered as disabled
 
-##### 10 February 2014 - Japura-GUI 7.0.0 available
+##### 10 February 2015 - Japura-GUI 7.0.0 available
 * the project has been migrated from SourceForge
 * compiled for Java 1.7+
