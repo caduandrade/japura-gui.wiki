@@ -4,12 +4,9 @@ The project is open source (under the LGPL license).
 
 Feel free to send me your suggestions or feedbacks at cadu@japura.org.
 
-
 > Downloads at http://search.maven.org/
 
-Maven dependency
-
-
+Maven dependency:
 ```xml
 <dependency>
     <groupId>org.japura</groupId>
