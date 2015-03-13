@@ -9,12 +9,14 @@ Feel free to send me your suggestions or feedbacks at cadu@japura.org.
 
 Maven dependency
 
-> <dependency>
->     <groupId>org.japura</groupId>
->     <artifactId>japura-gui</artifactId>
->     <version>7.0.2</version>
-> </dependency>
 
+```xml
+<dependency>
+    <groupId>org.japura</groupId>
+    <artifactId>japura-gui</artifactId>
+    <version>7.0.2</version>
+</dependency>
+```
 
 #### News
 
