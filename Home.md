@@ -1,9 +1,10 @@
 #### News
 
 ##### 12 March 2015 - Japura-GUI 7.0.2 available
-* BugFix: layout was not being calculated properly
-* BugFix: NullPointerException for null titleComponents parameter
-* BugFix: NullPointerException for null icon parameter
+* ToolTipButton
+ * BugFix: layout was not being calculated properly
+ * BugFix: NullPointerException for null titleComponents parameter
+ * BugFix: NullPointerException for null icon parameter
 
 ##### 11 March 2015 - Japura-GUI 7.0.1 available
 * TitleBar - new methods:
