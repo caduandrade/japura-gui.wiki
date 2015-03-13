@@ -7,7 +7,7 @@
 
 ##### 11 March 2015 - Japura-GUI 7.0.1 available
 * TitleBar - new methods:
-* public String getTitle()
+ * public String getTitle()
 * TitlePanel - new methods:
 * public void setTitle(String title)
 * public String getTitle()
