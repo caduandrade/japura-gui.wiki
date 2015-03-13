@@ -1,3 +1,21 @@
+Japura-GUI is a collection of Java Swing components.
+
+The project is open source (under the LGPL license).
+
+Feel free to send me your suggestions or feedbacks at cadu@japura.org.
+
+
+> Downloads at http://search.maven.org/
+
+Maven dependency
+
+> <dependency>
+>     <groupId>org.japura</groupId>
+>     <artifactId>japura-gui</artifactId>
+>     <version>7.0.2</version>
+> </dependency>
+
+
 #### News
 
 ##### 12 March 2015 - Japura-GUI 7.0.2 available
