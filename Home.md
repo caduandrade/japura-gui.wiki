@@ -9,17 +9,17 @@
 * TitleBar - new methods:
  * public String getTitle()
 * TitlePanel - new methods:
-* public void setTitle(String title)
-* public String getTitle()
-* public void setTitleForeground(Color color)
-* public Color getTitleForeground()
-* public void setTitleBackground(Color color)
-* public void setTitleBackground(Gradient gradient)
-* public Object getTitleBackground()
+ * public void setTitle(String title)
+ * public String getTitle()
+ * public void setTitleForeground(Color color)
+ * public Color getTitleForeground()
+ * public void setTitleBackground(Color color)
+ * public void setTitleBackground(Gradient gradient)
+ * public Object getTitleBackground()
 * ToolTipButton
-* adding a configurable delay to dispose the hint
-* new constructor to allow to add an extra component in the tooltip
-* BugFix: images were being rendered as disabled
+ * adding a configurable delay to dispose the hint
+ * new constructor to allow to add an extra component in the tooltip
+ * BugFix: images were being rendered as disabled
 
 ##### 10 February 2015 - Japura-GUI 7.0.0 available
 * the project has been migrated from SourceForge
