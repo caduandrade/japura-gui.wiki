@@ -4,40 +4,57 @@ It's a container to decorate a component with an image or another component
 
 ##### Example 1
 
-![](images/tooltipbutton/example1.png)
+![](images/decorator/example1.png)
 
 ```java
-    Icon icon = new ImageIcon(url);
-    String text = "Visit Japura project at http://www.japura.org";
-    ToolTipButton toolTipButton = new ToolTipButton(icon, text);
+    JPasswordField passField = new JPasswordField(10);
+    Decorator decorator = new Decorator(passField, Anchor.EAST);
+    decorator.setMargin(new Insets(0, 0, 0, 20));
+    decorator.addDecoration(new ImageIcon(urlKey));
 ```
 
 ---
 
-##### Example 2: extra component
+##### Example 2
 
-![](images/tooltipbutton/example2.png)
+![](images/decorator/example2.png)
 
 ```java
-    Icon icon = new ImageIcon(url);
-    String text = "Visit Japura project at http://www.japura.org";
+    JTextField field = new JTextField(11);
+    Decorator decorator = new Decorator(field, Anchor.EAST);
+    decorator.setMargin(new Insets(0, 0, 0, 7));
+    decorator.addDecoration(new ImageIcon(urlChecked));
+```
 
-    JButton button = new JButton("Click me!");
+---
 
-    JPanel panel = new JPanel();
-    panel.setLayout(new FlowLayout(FlowLayout.RIGHT));
-    panel.setOpaque(false);
-    panel.add(new JLabel("my button:"));
-    panel.add(button);
+##### Example 3
 
-    final ToolTipButton toolTipButton =
-      new ToolTipButton(icon, null, text, panel,
-        ToolTipButton.ToolTipButtonAnchor.SOUTH);
+![](images/decorator/example3.png)
 
-    button.addActionListener(new ActionListener() {
-      @Override
-      public void actionPerformed(ActionEvent e) {
-        toolTipButton.disposeTooltip();
-      }
-    });
+```java
+    JButton refreshButton = new JButton(new ImageIcon(urlRefresh));
+    refreshButton.setPreferredSize(new Dimension(22, 22));
+
+    JButton helpButton = new JButton(new ImageIcon(urlHelp));
+    helpButton.setPreferredSize(new Dimension(22, 22));
+
+    JTextArea field = new JTextArea(7, 20);
+    JScrollPane sp = new JScrollPane(field);
+    Decorator decorator =
+      new Decorator(sp, Anchor.NORTH_EAST, Direction.VERTICAL);
+
+    decorator.addDecoration(helpButton);
+    decorator.addDecoration(refreshButton);
+```
+
+---
+
+##### Example 4
+
+```java
+    JTextField field = new JTextField(11);
+    Decorator decorator = new Decorator(field, Anchor.EAST);
+    decorator.addDecoration("name", new ImageIcon(urlChecked));
+    decorator.removeDecoration("name");
 ```
