@@ -1,10 +1,8 @@
 It is a dropdown split button.
 
 * SplitButton modes
-
-** Button: the button shows the last used action.
-
-** Menu: the button opens a menu to the available actions.
+ * Button: the button shows the last used action.
+ * Menu: the button opens a menu to the available actions.
 
 ---
 
