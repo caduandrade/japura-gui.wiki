@@ -31,30 +31,54 @@ It is a dropdown split button.
 
 ---
 
-##### Example 1
+##### Example 3: adding action listeners and disabling buttons
 
 ![](images/splitbutton/example3.png)
 
 ```java
+    SplitButton button = new SplitButton();
+    button.addButton("Search");
+    button.addButton("Search adding");
+    button.addButton("Search removing");
 
+    button.setButtonEnabled("Search removing", false);
+
+    button.addActionListener("Search", new ActionListener() {
+      @Override
+      public void actionPerformed(ActionEvent e) {
+        // action
+      }
+    });
 ```
 
 ---
 
-##### Example 1
+##### Example 4: changing visibility of the buttons
 
 ![](images/splitbutton/example4.png)
 
 ```java
+	SplitButton button = new SplitButton();
+	button.addButton("Search");
+	button.addButton("Search adding");
+	button.addButton("Search removing");
 
+	button.setButtonVisible("Search removing", false);
 ```
 
 ---
 
-##### Example 1
+##### Example 5: adding separators
 
 ![](images/splitbutton/example5.png)
 
 ```java
-
+    SplitButton button = new SplitButton();
+    button.addButton("Undo");
+    button.addButton("Redo");
+    button.addSeparator();
+    button.addButton("Cut");
+    button.addButton("Copy");
+    button.addSeparator();
+    button.addButton("Select all");
 ```
