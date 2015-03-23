@@ -17,11 +17,15 @@ Maven dependency:
 
 #### News
 
-##### 12 March 2015 - Japura-GUI 7.0.2 available
+##### next version
 * TitlePanel
- * BugFix: layout was not being calculated properly
- * BugFix: NullPointerException for null titleComponents parameter
- * BugFix: NullPointerException for null icon parameter
+
+##### 12 March 2015 - Japura-GUI 7.0.2 available
+* LabelSeparator
+ * setLeftSeparatorWidth method renamed to setLeftGap
+ * getLeftSeparatorWidth method renamed to getLeftGap
+ * setRightSeparatorWidth method renamed to setRightGap
+ * getRightSeparatorWidth method renamed to getRightGap
 
 ##### 11 March 2015 - Japura-GUI 7.0.1 available
 * TitleBar - new methods:
