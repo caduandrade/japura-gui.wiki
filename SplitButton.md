@@ -6,22 +6,27 @@ It is a dropdown split button.
 
 ---
 
-##### Example 1
+##### Example 1: button mode
 
 ![](images/splitbutton/example1.png)
 
 ```java
-
+    SplitButton button = new SplitButton(SplitButton.BUTTON);
+    button.addButton("Action");
+    button.addButton("Other action");
 ```
 
 ---
 
-##### Example 1
+##### Example 2: menu mode
 
 ![](images/splitbutton/example2.png)
 
 ```java
-
+    SplitButton button = new SplitButton(SplitButton.MENU);
+    button.setText("Choose...");
+    button.addButton("Action");
+    button.addButton("Other action");
 ```
 
 ---
