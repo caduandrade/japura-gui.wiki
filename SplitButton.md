@@ -55,8 +55,6 @@ It is a dropdown split button.
 
 ##### Example 4: changing visibility of the buttons
 
-![](images/splitbutton/example4.png)
-
 ```java
 	SplitButton button = new SplitButton();
 	button.addButton("Search");
