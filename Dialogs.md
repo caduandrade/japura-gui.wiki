@@ -30,7 +30,7 @@ Standard and custom dialogs.
 
 ---
 
-##### Example 2
+##### Example 2: adding more components and messages
 
 ![](images/dialogs/information/example2.png)
 
@@ -46,12 +46,11 @@ Standard and custom dialogs.
 
 ---
 
-##### Example 3
+##### Example 3: changing the default text of the buttons.
 
 ![](images/dialogs/information/example3.png)
 
 ```java
-   // changing the default text buttons
     I18nAdapter.getAdapter().registerHandler(new HandlerString() {
 
       private HandlerString handlerString = new DefaultGUIHandlerString();
@@ -80,7 +79,7 @@ Standard and custom dialogs.
 
 ---
 
-##### Example 4
+##### Example 4: changing the dialog icons
 
 ![](images/dialogs/information/example4.png)
 
