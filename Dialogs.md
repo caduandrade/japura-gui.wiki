@@ -122,3 +122,76 @@ Standard and custom dialogs.
     });
     dialog.show();
 ```
+
+### WarningDialog
+
+##### Example 1
+
+![](images/dialogs/warning/example1.png)
+
+```java
+   // default text of the buttons
+    I18nAdapter.getAdapter().registerHandler(new DefaultGUIHandlerString());
+
+    WarningDialog.show(title, message);
+```
+
+---
+
+##### Example 2: removing the dialog icon
+
+![](images/dialogs/warning/example2.png)
+
+```java
+    // default text of the buttons
+    I18nAdapter.getAdapter().registerHandler(new DefaultGUIHandlerString());
+
+    WarningDialog dialog = new WarningDialog(title, message);
+    dialog.setMessageIcon(null);
+    dialog.show();
+```
+
+### QuestionDialog
+
+##### Example 1
+
+![](images/dialogs/question/example1.png)
+
+```java
+    // default text of the buttons
+    I18nAdapter.getAdapter().registerHandler(new DefaultGUIHandlerString());
+
+    QuestionDialog.show(title, message);
+```
+
+---
+
+##### Example 2: input dialog
+
+![](images/dialogs/question/example2.png)
+
+```java
+    String title = "Rename";
+    String message = "Enter the name";
+    final QuestionDialog dialog = new QuestionDialog(title, message);
+
+    final JTextField field = new JTextField();
+    field.addKeyListener(new KeyAdapter() {
+      @Override
+      public void keyTyped(KeyEvent e) {
+        boolean empty = (field.getText().length() == 0);
+        dialog.setButtonEnabled(QuestionButton.YES, !empty);
+      }
+    });
+    dialog.addContent(field);
+
+    dialog.setButtonText(QuestionButton.NO, "Cancel");
+
+    dialog.setButtonText(QuestionButton.YES, "Confirm");
+    dialog.setButtonEnabled(QuestionButton.YES, false);
+
+    QuestionDialogResult result = dialog.show();
+    String text = field.getText();
+    System.out.println(result);
+    System.out.println(text);
+```
