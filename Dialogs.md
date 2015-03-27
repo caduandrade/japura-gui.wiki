@@ -195,3 +195,38 @@ Standard and custom dialogs.
     System.out.println(result);
     System.out.println(text);
 ```
+
+## Custom Dialogs
+
+##### Example 1: custom dialog from scratch
+
+![](images/dialogs/custom/example1.png)
+
+```java
+    CustomDialog dialog = new CustomDialog(title, message);
+
+    int button1Index = dialog.addButton("button 1");
+    int button2Index = dialog.addButton("button 2");
+
+    dialog.addContent(new LabelSeparator("separator"));
+    dialog.addContent(new JCheckBox("checkbox"));
+    dialog.addMessageBlock("second message block");
+
+    dialog.addButtonAction(button1Index, new ActionListener() {
+      @Override
+      public void actionPerformed(ActionEvent e) {
+        System.out.println("action 1");
+      }
+    });
+    dialog.addButtonAction(button2Index, new ActionListener() {
+      @Override
+      public void actionPerformed(ActionEvent e) {
+        System.out.println("action 2");
+      }
+    });
+
+    dialog.setDialogIcon(new ImageIcon(url));
+    dialog.setMessageIcon(new ImageIcon(url));
+
+    dialog.show();
+```
