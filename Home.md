@@ -18,7 +18,7 @@ Maven dependency:
 #### News
 
 ##### next version
-* adding Dialogs class for creating standard and custom dialogs
+* adding standard and custom dialogs
 
 ##### 12 March 2015 - Japura-GUI 7.0.2 available
 * TitlePanel
