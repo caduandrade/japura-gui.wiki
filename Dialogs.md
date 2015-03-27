@@ -228,5 +228,6 @@ Standard and custom dialogs.
     dialog.setDialogIcon(new ImageIcon(url));
     dialog.setMessageIcon(new ImageIcon(url));
 
-    dialog.show();
+    Integer result = dialog.show();
+    System.out.println(result);
 ```
