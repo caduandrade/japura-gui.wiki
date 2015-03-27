@@ -1,7 +1,5 @@
 Standard and custom dialogs.
 
----
-
 ## Standard Dialogs
 
 ### ErrorDialog
@@ -17,3 +15,111 @@ Standard and custom dialogs.
     ErrorDialog.show(title, message);
 ```
 
+### InformationDialog
+
+##### Example 1
+
+![](images/dialogs/information/example1.png)
+
+```java
+    // default text buttons
+    I18nAdapter.getAdapter().registerHandler(new DefaultGUIHandlerString());
+
+    InformationDialog.show(title, message);
+```
+
+---
+
+##### Example 2
+
+![](images/dialogs/information/example2.png)
+
+```java
+    // default text buttons
+    I18nAdapter.getAdapter().registerHandler(new DefaultGUIHandlerString());
+
+    InformationDialog dialog = new InformationDialog(title, message);
+    dialog.addContent(new LabelSeparator("Details"));
+    dialog.addMessageBlock(detailedMessage);
+    dialog.show();
+```
+
+---
+
+##### Example 3
+
+![](images/dialogs/information/example3.png)
+
+```java
+   // changing the default text buttons
+    I18nAdapter.getAdapter().registerHandler(new HandlerString() {
+
+      private HandlerString handlerString = new DefaultGUIHandlerString();
+
+      @Override
+      public String getString(String key) {
+        if (key == null) {
+          return null;
+        }
+        if (GUIStringKeys.YES.getKey().equals(key)) {
+          return "Confirm";
+        }
+        if (GUIStringKeys.NO.getKey().equals(key)) {
+          return "Cancel";
+        }
+        if (GUIStringKeys.CLOSE.getKey().equals(key)) {
+          return "OK";
+        }
+
+        return handlerString.getString(key);
+      }
+    });
+
+    InformationDialog.show(title, message);
+```
+
+---
+
+##### Example 4
+
+![](images/dialogs/information/example4.png)
+
+```java
+    String title = "Buy";
+    String message = "Thank you for purchasing";
+
+    InformationDialog dialog = new InformationDialog(title, message);
+
+    dialog.setButtonText("OK");
+    dialog.setDialogIcon(new ImageIcon(dialogIconURL));
+    dialog.setMessageIcon(new ImageIcon(messageIconURL));
+
+    dialog.show();
+```
+
+---
+
+##### Example 5: changing the default icons
+
+```java
+    // changing the default icons for all dialogs
+    InformationDialog.setDefaultDialogIcon(new ImageIcon(dialogIconURL));
+    InformationDialog.setDefaultMessageIcon(new ImageIcon(messageIconURL));
+
+    InformationDialog.show(title, message);
+```
+
+---
+
+##### Example 6: action after the dialog dispose
+
+```java
+    InformationDialog dialog = new InformationDialog(title, message);
+    dialog.addButtonAction(new ActionListener() {
+      @Override
+      public void actionPerformed(ActionEvent e) {
+        System.out.println("action!");
+      }
+    });
+    dialog.show();
+```
