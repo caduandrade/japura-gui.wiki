@@ -2,11 +2,11 @@ Standard and custom dialogs.
 
 ---
 
-## Standard Dialogs examples
+## Standard Dialogs
 
 ### ErrorDialog
 
-##### example 1
+##### Example 1
 
 ![](images/dialogs/error/example1.png)
 
