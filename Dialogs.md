@@ -9,7 +9,7 @@ Standard and custom dialogs.
 ![](images/dialogs/error/example1.png)
 
 ```java
-    // default text buttons
+    // default text of the buttons
     I18nAdapter.getAdapter().registerHandler(new DefaultGUIHandlerString());
 
     ErrorDialog.show(title, message);
@@ -22,7 +22,7 @@ Standard and custom dialogs.
 ![](images/dialogs/information/example1.png)
 
 ```java
-    // default text buttons
+    // default text of the buttons
     I18nAdapter.getAdapter().registerHandler(new DefaultGUIHandlerString());
 
     InformationDialog.show(title, message);
@@ -35,7 +35,7 @@ Standard and custom dialogs.
 ![](images/dialogs/information/example2.png)
 
 ```java
-    // default text buttons
+    // default text of the buttons
     I18nAdapter.getAdapter().registerHandler(new DefaultGUIHandlerString());
 
     InformationDialog dialog = new InformationDialog(title, message);
