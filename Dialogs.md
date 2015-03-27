@@ -1,16 +1,19 @@
-It is a image button to show a tooltip message.
-
-The message appears with the mouse click or mouse over.
+Standard and custom dialogs.
 
 ---
 
-##### Example 1
+## Standard Dialogs examples
 
-![](images/tooltipbutton/example1.png)
+### ErrorDialog
+
+##### example 1
+
+![](images/dialogs/error/example1.png)
 
 ```java
-    Icon icon = new ImageIcon(url);
-    String text = "Visit Japura project at http://www.japura.org";
-    ToolTipButton toolTipButton = new ToolTipButton(icon, text);
+    // default text buttons
+    I18nAdapter.getAdapter().registerHandler(new DefaultGUIHandlerString());
+
+    ErrorDialog.show(title, message);
 ```
 
