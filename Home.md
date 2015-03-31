@@ -19,6 +19,9 @@ Maven dependency:
 
 ##### next version
 * adding [Dialogs](https://github.com/caduandrade/japura-gui/wiki/Dialogs): standard and custom dialogs
+* ButtonTextField
+ * method changed: _addButton(String buttonName, URL icon, ActionListener listener)_ to _addButton(String buttonName, Icon icon, ActionListener listener)_
+ * method changed: _setFixedIcon(URL fixedIcon)_ to _setFixedIcon(Icon fixedIcon)_
 
 ##### 12 March 2015 - Japura-GUI 7.0.2 available
 * TitlePanel
