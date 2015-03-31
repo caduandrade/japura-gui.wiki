@@ -20,7 +20,7 @@ Maven dependency:
 ##### next version
 * CheckComboBox
  * BugFix: The KeyEvent in processKeyEvent was not propagated to the super class. _Thanks to [Egor Tsinko](https://github.com/etsinko)_
-* adding [Dialogs](https://github.com/caduandrade/japura-gui/wiki/Dialogs): standard and custom dialogs
+* Adding [Dialogs](https://github.com/caduandrade/japura-gui/wiki/Dialogs): standard and custom dialogs
 * ButtonTextField
  * method changed: _addButton(String buttonName, URL icon, ActionListener listener)_ to _addButton(String buttonName, Icon icon, ActionListener listener)_
  * method changed: _setFixedIcon(URL fixedIcon)_ to _setFixedIcon(Icon fixedIcon)_
