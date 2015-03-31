@@ -29,9 +29,9 @@ Accepts:
     };
 
     ButtonTextField field = new ButtonTextField(10);
-    field.addButton("Increase", urlSortIncrease, actionListener);
-    field.addButton("Decrease", urlSortDecrease, actionListener);
-    field.setFixedIcon(urlFind);
+    field.addButton("Increase", sortIncreaseIcon, actionListener);
+    field.addButton("Decrease", sortDecreaseIcon, actionListener);
+    field.setFixedIcon(findIcon);
 
     field.addButtonTextFieldListener(new ButtonTextFieldListener() {
       @Override
@@ -61,8 +61,8 @@ Accepts:
     };
 
     ButtonTextField field = new ButtonTextField(10);
-    field.addButton("Increase", urlSortIncrease, actionListener);
-    field.addButton("Decrease", urlSortDecrease, actionListener);
+    field.addButton("Increase", sortIncreaseIcon, actionListener);
+    field.addButton("Decrease", sortDecreaseIcon, actionListener);
     field.setSelectedDropDownIconVisible(false);
 ```
 
@@ -81,8 +81,8 @@ Accepts:
     };
 
     ButtonTextField field = new ButtonTextField(10);
-    field.addButton("Find", urlFind, actionListener);
-    field.setDropDownVisible(false);    
+    field.addButton("Find", findIcon, actionListener);
+    field.setDropDownVisible(false);  
 ```
 
 ---
@@ -101,6 +101,6 @@ Accepts:
 
     JPasswordField pf = new JPasswordField(10);
     ButtonTextField field = new ButtonTextField(pf);
-    field.addButton("Login", urlKey, actionListener);
-    field.setDropDownVisible(false);    
+    field.addButton("Login", keyIcon, actionListener);
+    field.setDropDownVisible(false);  
 ```
