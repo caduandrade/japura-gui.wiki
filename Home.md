@@ -11,7 +11,7 @@ Maven dependency:
 <dependency>
     <groupId>org.japura</groupId>
     <artifactId>japura-gui</artifactId>
-    <version>7.0.2</version>
+    <version>7.1.0</version>
 </dependency>
 ```
 
