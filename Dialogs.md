@@ -231,3 +231,23 @@ Standard and custom dialogs.
     Integer result = dialog.show();
     System.out.println(result);
 ```
+
+---
+
+##### Example 2: setting the button for dialog dispose
+
+```java
+    String title = DialogTexts.TITLE;
+    String message = DialogTexts.MESSAGE;
+
+    CustomDialog dialog = new CustomDialog(title, message);
+
+    int button1Index = dialog.addButton("button 1");
+    dialog.addButton("button 2");
+
+    dialog.setDefaultButtonForDispose(button1Index);
+
+    Integer result = dialog.show();
+    System.out.println(result);
+```
+
