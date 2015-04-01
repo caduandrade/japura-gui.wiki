@@ -190,7 +190,7 @@ Standard and custom dialogs.
     dialog.setButtonText(QuestionButton.YES, "Confirm");
     dialog.setButtonEnabled(QuestionButton.YES, false);
 
-    QuestionDialogResult result = dialog.show();
+    boolean result = dialog.show();
     String text = field.getText();
     System.out.println(result);
     System.out.println(text);
