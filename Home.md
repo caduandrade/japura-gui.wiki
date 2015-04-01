@@ -17,6 +17,11 @@ Maven dependency:
 
 #### News
 
+##### next version
+* DynamicList renamed to DropDownFilteredList
+* DropDownFilteredList
+ * new method: _setItems(List<T> items)_
+
 ##### 01 April 2015 - Japura-GUI 7.1.0 available (I'm not fooling you)
 * CheckComboBox
  * BugFix: The KeyEvent in processKeyEvent was not propagated to the super class. _Thanks to [Egor Tsinko](https://github.com/etsinko)_
