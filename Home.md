@@ -17,7 +17,7 @@ Maven dependency:
 
 #### News
 
-##### next version
+##### 1 April 2015 - Japura-GUI 7.1.0 available (I'm not fooling you)
 * CheckComboBox
  * BugFix: The KeyEvent in processKeyEvent was not propagated to the super class. _Thanks to [Egor Tsinko](https://github.com/etsinko)_
 * Adding [Dialogs](https://github.com/caduandrade/japura-gui/wiki/Dialogs): standard and custom dialogs
