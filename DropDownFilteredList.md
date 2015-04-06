@@ -1,4 +1,4 @@
-DropDown filtered list.
+DropDown list filtered from the field's text.
 
 ---
 
