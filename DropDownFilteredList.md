@@ -29,8 +29,6 @@ DropDown list filtered from the field's text.
 
 ##### Example 3
 
-![](images/dropdownfilteredlist/example3.png)
-
 ```java
   public static class Country {
     private final String name;
