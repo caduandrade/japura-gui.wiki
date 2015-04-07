@@ -11,13 +11,13 @@ Maven dependency:
 <dependency>
     <groupId>org.japura</groupId>
     <artifactId>japura-gui</artifactId>
-    <version>7.1.0</version>
+    <version>7.2.0</version>
 </dependency>
 ```
 
 #### News
 
-##### next version
+##### 07 April 2015 - Japura-GUI 7.2.0 available
 * DynamicList renamed to DropDownFilteredList
 * DropDownFilteredList
  * new method: _setItems(List items)_
