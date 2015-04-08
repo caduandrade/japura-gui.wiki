@@ -17,6 +17,17 @@ Maven dependency:
 
 #### News
 
+##### next version
+* DropDownFilteredList
+ * BugFix: 
+ * removed methods:
+  * public void setMaxListWidth(int width)
+  * public int getMaxListWidth()
+ * method changed: _public void setItems(List<T> items)_ to _public void setItems(Collection<T> items)_
+ * new methods: 
+  * _public void setMaxVisibleRowCount(int count)_
+  * _public int getMaxVisibleRowCount()_
+
 ##### 07 April 2015 - Japura-GUI 7.2.0 available
 * DynamicList renamed to DropDownFilteredList
 * DropDownFilteredList
