@@ -35,9 +35,12 @@ Maven dependency:
 ---
 
 ##### 07 April 2015 - Japura-GUI 7.2.0 available
+
 * DynamicList renamed to DropDownFilteredList
-* DropDownFilteredList
- * new method: _setItems(List items)_
+
+###### DropDownFilteredList
+
+* new method: _setItems(List items)_
 
 ##### 01 April 2015 - Japura-GUI 7.1.0 available (I'm not fooling you)
 * CheckComboBox
