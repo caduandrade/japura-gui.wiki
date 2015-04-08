@@ -42,24 +42,36 @@ Maven dependency:
 
 * new method: _setItems(List items)_
 
+---
+
 ##### 01 April 2015 - Japura-GUI 7.1.0 available (I'm not fooling you)
-* CheckComboBox
- * BugFix: The KeyEvent in processKeyEvent was not propagated to the super class. _Thanks to [Egor Tsinko](https://github.com/etsinko)_
+
+###### CheckComboBox
+* BugFix: The KeyEvent in processKeyEvent was not propagated to the super class. _Thanks to [Egor Tsinko](https://github.com/etsinko)_
 * Adding [Dialogs](https://github.com/caduandrade/japura-gui/wiki/Dialogs): standard and custom dialogs
-* ButtonTextField
- * method changed: _addButton(String buttonName, URL icon, ActionListener listener)_ to _addButton(String buttonName, Icon icon, ActionListener listener)_
- * method changed: _setFixedIcon(URL fixedIcon)_ to _setFixedIcon(Icon fixedIcon)_
+
+###### ButtonTextField
+* method changed: _addButton(String buttonName, URL icon, ActionListener listener)_ to _addButton(String buttonName, Icon icon, ActionListener listener)_
+* method changed: _setFixedIcon(URL fixedIcon)_ to _setFixedIcon(Icon fixedIcon)_
+
+---
 
 ##### 12 March 2015 - Japura-GUI 7.0.2 available
-* TitlePanel
- * BugFix: layout was not being calculated properly
- * BugFix: NullPointerException for null titleComponents parameter
- * BugFix: NullPointerException for null icon parameter
+
+###### TitlePanel
+* BugFix: layout was not being calculated properly
+* BugFix: NullPointerException for null titleComponents parameter
+* BugFix: NullPointerException for null icon parameter
+
+---
 
 ##### 11 March 2015 - Japura-GUI 7.0.1 available
-* TitleBar - new methods:
- * public String getTitle()
-* TitlePanel - new methods:
+
+###### TitleBar
+* new method: public String getTitle()
+
+###### TitlePanel
+* new methods:
  * public void setTitle(String title)
  * public String getTitle()
  * public void setTitleForeground(Color color)
@@ -67,10 +79,13 @@ Maven dependency:
  * public void setTitleBackground(Color color)
  * public void setTitleBackground(Gradient gradient)
  * public Object getTitleBackground()
-* ToolTipButton
+
+###### ToolTipButton
  * adding a configurable delay to dispose the hint
  * new constructor to allow to add an extra component in the tooltip
  * BugFix: images were being rendered as disabled
+
+---
 
 ##### 10 February 2015 - Japura-GUI 7.0.0 available
 * the project has been migrated from SourceForge
