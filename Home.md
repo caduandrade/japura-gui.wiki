@@ -17,13 +17,12 @@ Maven dependency:
 
 #### News
 
-
 ---
 
 ##### next version
 
 ###### DropDownFilteredList
-* BugFix: The dialog size was not being calculated correctly
+* BugFix: The dialog size was not being calculated correctly. _Thanks to [Luan](https://github.com/lu4nation)_
 * removed methods:
  * public void setMaxListWidth(int width)
  * public int getMaxListWidth()
