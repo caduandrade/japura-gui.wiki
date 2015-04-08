@@ -27,7 +27,7 @@ Maven dependency:
 * removed methods:
  * public void setMaxListWidth(int width)
  * public int getMaxListWidth()
-* method changed: _public void setItems(List<T> items)_ to _public void setItems(Collection<T> items)_
+* method changed: _public void setItems(List items)_ to _public void setItems(Collection items)_
 * new methods: 
  * _public void setMaxVisibleRowCount(int count)_
  * _public int getMaxVisibleRowCount()_
