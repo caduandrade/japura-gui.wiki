@@ -18,6 +18,12 @@ Maven dependency:
 #### News
 
 ##### next version
+* D
+** dd
+*** r
+
+
+
 * DropDownFilteredList
  * BugFix: The dialog size was not being calculated correctly
  * removed methods:
