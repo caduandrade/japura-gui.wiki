@@ -4,7 +4,8 @@ DropDown list filtered from the field's text.
 
 ##### Example 1
 
-![](images/dropdownfilteredlist/example1.png)
+![](images/dropdownfilteredlist/example1a.png)
+![](images/dropdownfilteredlist/example1b.png)
 
 ```java
     JTextField field = new JTextField(20);
@@ -15,7 +16,8 @@ DropDown list filtered from the field's text.
 
 ##### Example 2
 
-![](images/dropdownfilteredlist/example2.png)
+![](images/dropdownfilteredlist/example2a.png)
+![](images/dropdownfilteredlist/example2b.png)
 
 ```java
     ButtonTextField field = new ButtonTextField(20);
