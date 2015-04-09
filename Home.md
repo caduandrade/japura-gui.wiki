@@ -31,6 +31,12 @@ Maven dependency:
  * _public void setMaxVisibleRowCount(int count)_
  * _public int getMaxVisibleRowCount()_
 
+###### Dialogs
+* renamed methods:
+ * _setDefaultButtonForDispose(Integer button)_ to _setDefaultButtonForDialogClose(Integer button)_
+ * _getDefaultButtonForDispose()_ to _getDefaultButtonForDialogClose()_
+* new classes: _DialogBuilder_ and _DefaultDialogBuilder_
+
 ---
 
 ##### 07 April 2015 - Japura-GUI 7.2.0 available
