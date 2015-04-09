@@ -5,6 +5,7 @@ DropDown list filtered from the field's text.
 ##### Example 1
 
 ![](images/dropdownfilteredlist/example1a.png)
+
 ![](images/dropdownfilteredlist/example1b.png)
 
 ```java
@@ -17,6 +18,7 @@ DropDown list filtered from the field's text.
 ##### Example 2
 
 ![](images/dropdownfilteredlist/example2a.png)
+
 ![](images/dropdownfilteredlist/example2b.png)
 
 ```java
