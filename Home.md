@@ -11,7 +11,7 @@ Maven dependency:
 <dependency>
     <groupId>org.japura</groupId>
     <artifactId>japura-gui</artifactId>
-    <version>7.2.0</version>
+    <version>7.3.0</version>
 </dependency>
 ```
 
@@ -19,7 +19,7 @@ Maven dependency:
 
 ---
 
-##### next version
+##### 13 April 2015 - Japura-GUI 7.3.0 available
 
 ###### DropDownFilteredList
 * BugFix: The dialog size was not being calculated correctly. _Thanks to [Luan](https://github.com/lu4nation)_
