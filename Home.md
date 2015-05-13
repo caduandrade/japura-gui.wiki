@@ -15,6 +15,10 @@ Maven dependency:
 </dependency>
 ```
 
+Japura-GUI dependencie:
+1. japura-util (7.1.0)
+2. miglayout-swing (4.2)
+
 #### News
 
 ---
