@@ -47,7 +47,7 @@ ComboBox with CheckBoxes.
 
 ---
 
-Example 3: changing renderer
+##### Example 3: changing renderer
 
 ![](images/checkcombobox/example3.png)
 
@@ -98,7 +98,7 @@ Example 3: changing renderer
 
 ---
 
-Example 4: adding listeners
+##### Example 4: adding listeners
 
 ```java
  CheckComboBox ccb = new CheckComboBox(); 
