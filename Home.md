@@ -30,6 +30,9 @@ Japura-GUI dependencies:
 
 * adding DropDownFilteredList.Filter interface to change the filter behavior
 * adding DropDownFilteredList.DefaultFilter 
+* new methods:
+ * public void setFilter(Filter filter)
+ * public Filter getFilter()
 
 ---
 
