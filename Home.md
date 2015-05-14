@@ -24,6 +24,15 @@ Japura-GUI dependencies:
 
 ---
 
+##### 14 May 2015 - Japura-GUI 7.4.0 available
+
+###### DropDownFilteredList
+
+* adding DropDownFilteredList.Filter interface to change the filter behavior
+* adding DropDownFilteredList.DefaultFilter 
+
+---
+
 ##### 13 April 2015 - Japura-GUI 7.3.0 available
 
 ###### DropDownFilteredList
