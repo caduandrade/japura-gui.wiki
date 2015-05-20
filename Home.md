@@ -11,7 +11,7 @@ Maven dependency:
 <dependency>
     <groupId>org.japura</groupId>
     <artifactId>japura-gui</artifactId>
-    <version>7.3.0</version>
+    <version>7.4.1</version>
 </dependency>
 ```
 
@@ -21,6 +21,13 @@ Japura-GUI dependencies:
 2. miglayout-swing (4.2)
 
 #### News
+
+---
+
+##### 20 May 2015 - Japura-GUI 7.4.1 available
+
+###### ToolTipButton
+* BugFix: Message background was not transparent on NimbusLookAndFeel. _Thanks to [tostrem]
 
 ---
 
