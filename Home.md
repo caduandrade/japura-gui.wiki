@@ -27,8 +27,7 @@ Japura-GUI dependencies:
 ##### 20 May 2015 - Japura-GUI 7.4.1 available
 
 ###### ToolTipButton
-* BugFix: Message background was not transparent on NimbusLookAndFeel. _Thanks to [Trond]https://github.com/tostrem_
-
+* BugFix: Message background was not transparent on NimbusLookAndFeel. _Thanks to [Trond](https://github.com/tostrem)_
 ---
 
 ##### 14 May 2015 - Japura-GUI 7.4.0 available
