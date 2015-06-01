@@ -11,7 +11,7 @@ Maven dependency:
 <dependency>
     <groupId>org.japura</groupId>
     <artifactId>japura-gui</artifactId>
-    <version>7.4.1</version>
+    <version>7.5.0</version>
 </dependency>
 ```
 
@@ -21,6 +21,14 @@ Japura-GUI dependencies:
 2. miglayout-swing (4.2)
 
 #### News
+
+---
+
+##### 01 June 2015 - Japura-GUI 7.5.0 available
+
+###### ButtonTextField
+* new method: public Cursor getIconCursor()
+* keeping the cursor when the ActionListener button is null.
 
 ---
 
