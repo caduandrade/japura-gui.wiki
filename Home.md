@@ -24,6 +24,13 @@ Japura-GUI dependencies:
 
 ---
 
+##### next version
+
+###### DropDownFilteredList
+* BugFix: List selection is triggered only to double-click. Changed to simple-click.
+
+---
+
 ##### 01 June 2015 - Japura-GUI 7.5.0 available
 
 ###### ButtonTextField
