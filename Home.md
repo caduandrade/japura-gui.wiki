@@ -11,7 +11,7 @@ Maven dependency:
 <dependency>
     <groupId>org.japura</groupId>
     <artifactId>japura-gui</artifactId>
-    <version>7.5.0</version>
+    <version>7.5.1</version>
 </dependency>
 ```
 
@@ -24,7 +24,7 @@ Japura-GUI dependencies:
 
 ---
 
-##### next version
+##### 25 June 2015 - Japura-GUI 7.5.1 available
 
 ###### DropDownFilteredList
 * BugFix: List selection is triggered only to double-click. Changed to simple-click.
