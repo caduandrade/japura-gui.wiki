@@ -28,6 +28,7 @@ Japura-GUI dependencies:
 
 ###### CheckComboBox
 * BugFix: Not recognizing the look and feel insets.
+
 ###### DropDownFilteredList
 * BugFix: Not working properly inside a JScrollPane.
 
