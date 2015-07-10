@@ -26,6 +26,8 @@ Japura-GUI dependencies:
 
 ##### 10 July 2015 - Japura-GUI 7.5.2 available
 
+###### CheckComboBox
+* BugFix: Not recognizing the look and feel insets.
 ###### DropDownFilteredList
 * BugFix: Not working properly inside a JScrollPane.
 
