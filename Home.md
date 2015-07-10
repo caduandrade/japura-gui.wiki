@@ -11,7 +11,7 @@ Maven dependency:
 <dependency>
     <groupId>org.japura</groupId>
     <artifactId>japura-gui</artifactId>
-    <version>7.5.1</version>
+    <version>7.5.2</version>
 </dependency>
 ```
 
@@ -27,7 +27,7 @@ Japura-GUI dependencies:
 ##### 10 July 2015 - Japura-GUI 7.5.2 available
 
 ###### CheckComboBox
-* BugFix: Not recognizing the look and feel insets.
+* BugFix: Not recognizing the look and feel insets. _Thanks to [Manuel Laggner](https://github.com/mlaggner)_
 
 ###### DropDownFilteredList
 * BugFix: Not working properly inside a JScrollPane.
