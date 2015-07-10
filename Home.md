@@ -24,6 +24,13 @@ Japura-GUI dependencies:
 
 ---
 
+##### 10 July 2015 - Japura-GUI 7.5.2 available
+
+###### DropDownFilteredList
+* BugFix: Not working properly inside a JScrollPane.
+
+---
+
 ##### 25 June 2015 - Japura-GUI 7.5.1 available
 
 ###### DropDownFilteredList
